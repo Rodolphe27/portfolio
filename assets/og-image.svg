@@ -28,7 +28,7 @@
     <text x="30" y="12" fill="#f0f4ff" font-size="20" font-weight="700" letter-spacing="1.5">RODOLPHE LST</text>
   </g>
 
-  <text x="88" y="300" fill="#f0f4ff" font-size="76" font-weight="800" letter-spacing="-1">Backend &amp; AI Systems</text>
+  <text x="88" y="300" fill="#f0f4ff" font-size="76" font-weight="800" letter-spacing="-1">AI Systems</text>
   <text x="90" y="372" fill="#4f9eff" font-size="40" font-weight="600" letter-spacing="0.5">Agentic AI, RAG and evaluation</text>
 
   <text x="92" y="452" fill="#8791a8" font-size="27" letter-spacing="0.5">Rodolphe Loic Souassi Tatang &#183; FH Dortmund</text>
@@ -47,12 +47,12 @@
       <text x="50" y="26" text-anchor="middle">RAG</text>
     </g>
     <g transform="translate(408,0)">
-      <rect x="0" y="0" width="112" height="40" rx="8" fill="#141720" stroke="#1c2030"/>
-      <text x="56" y="26" text-anchor="middle">Java</text>
+      <rect x="0" y="0" width="100" height="40" rx="8" fill="#141720" stroke="#1c2030"/>
+      <text x="50" y="26" text-anchor="middle">MCP</text>
     </g>
-    <g transform="translate(532,0)">
+    <g transform="translate(520,0)">
       <rect x="0" y="0" width="168" height="40" rx="8" fill="#141720" stroke="#1c2030"/>
-      <text x="84" y="26" text-anchor="middle">Spring Boot</text>
+      <text x="84" y="26" text-anchor="middle">Evaluation</text>
     </g>
   </g>
 
